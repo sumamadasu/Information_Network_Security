@@ -1,11 +1,9 @@
 # Lab 11: Configure a Site-to-Site VPN (IPsec)
 
-**Report:** [Lab11_Site_to_Site_VPN.pdf](./Lab11_Site_to_Site_VPN.pdf)  
+**Report:** [Site_to_Site_VPN.pdf](./Site_to_Site_VPN.pdf)  
 **Course:** Network Security  
 **Topic:** Cisco IOS Site-to-Site IPsec VPN with EIGRP Routing  
 
-> **⚠️ Educational Lab Note:**  
-> This lab was built and verified in an isolated **Cisco Packet Tracer** simulation environment for academic and portfolio documentation purposes. Pre-shared keys used in the lab (e.g., `vpn-cisco123`) are strictly for demonstration—production deployments should use strong, randomly generated secrets or certificate-based authentication.
 
 ---
 
